@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "detran-leads"
+version = "0.1.0"
+description = "Extrai instrutores de trânsito autônomos credenciados pelos DETRANs estaduais."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "selectolax>=0.3.21",
+    "pydantic>=2.7",
+    "phonenumbers>=8.13",
+]
+
+[project.optional-dependencies]
+# Vários DETRANs publicam a relação em PDF. Instale quando o primeiro adapter de PDF chegar.
+pdf = ["pdfplumber>=0.11"]
+dev = ["pytest>=8.0", "respx>=0.21", "ruff>=0.5"]
+
+[project.scripts]
+leads = "detran_leads.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/detran_leads"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

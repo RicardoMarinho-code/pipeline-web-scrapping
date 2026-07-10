@@ -1,0 +1,67 @@
+<!--
+  Fixture sintética do DETRAN-AC. Nenhum dado real: nomes, telefones e e-mails são
+  inventados. O que é fiel são os DEFEITOS da página real, que servem de regressão:
+
+    reg. 2  -> "Cod;1002"          separador ponto e vírgula
+    reg. 3  -> "Cod1003"           sem separador nenhum
+    reg. 3  -> "Municìpio:"        crase no lugar do acento agudo
+    reg. 4  -> "Município X"       sem dois-pontos, e nome dentro de <strong>
+    reg. 5  -> "@gmailcom"         e-mail digitado errado; o telefone continua bom
+    reg. 5  -> "Porto Valter"      grafia que o IBGE registra como "Porto Walter"
+    reg. 5/6-> nº de ordem "5"     repetido: o sequencial não é chave, a credencial é
+    reg. 7  -> município fictício  precisa cair em rejected/, não passar batido
+    rodapé  -> contato do DETRAN   fora do container; não pode virar lead
+-->
+<html>
+<body>
+<div class="elementor-widget-container">
+<p style="text-align: center;"><strong>LISTA INSTRUTORES AUTÔNOMOS</strong></p>
+
+<p>1&nbsp;&nbsp;&nbsp;&nbsp; Ana Paula Ribeiro &nbsp;&nbsp; Cod:1001&nbsp;&nbsp;</p>
+<p>Contato: (68) 99911-0001, E-mail: <a href="mailto:ana.ribeiro@example.com">ana.ribeiro@example.com</a></p>
+<p>Município: Rio Branco</p>
+<p>&nbsp;</p>
+
+<p>2&nbsp;&nbsp;&nbsp; Bruno Carvalho Lima &nbsp; Cod;1002&nbsp;</p>
+<p>Contato:(68) 99911-0002, E-mail: <a href="mailto:bruno.lima@example.com">bruno.lima@example.com</a></p>
+<p>Município: Cruzeiro do Sul</p>
+<p>&nbsp;</p>
+
+<p>3&nbsp;&nbsp;&nbsp; Carla Souza Mendes &nbsp; Cod1003</p>
+<p>Contato: (68) 99911-0003, E-mail: <a href="mailto:carla.mendes@example.com">carla.mendes@example.com</a></p>
+<p>Municìpio: Sena Madureira</p>
+<p>&nbsp;</p>
+
+<p>4&nbsp;&nbsp;&nbsp; <strong>Diego Alves Nunes</strong> &nbsp;&nbsp; Cod: 1004&nbsp;</p>
+<p>Contato: (68) 99911-0004, E-mail: <a href="mailto:diego.nunes@example.com">diego.nunes@example.com</a></p>
+<p>Município Rodrigues Alves</p>
+<p>&nbsp;</p>
+
+<p>5&nbsp;&nbsp;&nbsp; Elisa Moreira Pinto &nbsp; Cod:1005</p>
+<p>Contato: (68) 99911-0005, E-mail: <a href="mailto:elisa.pinto@gmailcom">elisa.pinto@gmailcom</a></p>
+<p>Vinculado: Auto Escola Exemplo</p>
+<p>Município: Porto Valter</p>
+<p>&nbsp;</p>
+
+<p>5&nbsp;&nbsp;&nbsp; Fabio Teixeira Rocha &nbsp; Cod:1006</p>
+<p>Contato: (68) 99911-0006, E-mail: <a href="mailto:fabio.rocha@example.com">fabio.rocha@example.com</a></p>
+<p>Município: Rio Branco</p>
+<p>&nbsp;</p>
+
+<p>6&nbsp;&nbsp;&nbsp; Gustavo Henrique Farias &nbsp; Cod:1007</p>
+<p>Contato: (68) 99911-0007, E-mail: <a href="mailto:gustavo.farias@example.com">gustavo.farias@example.com</a></p>
+<p>Município: Vila Fictícia</p>
+<p>&nbsp;</p>
+
+<p>7&nbsp;&nbsp;&nbsp; Helena Braga Cordeiro &nbsp; Cod:1008</p>
+<p>Contato: (68) 99911-0008, E-mail: <a href="mailto:helena.cordeiro@example.com">helena.cordeiro@example.com</a></p>
+<p>Município: Tarauacá</p>
+</div>
+
+<div class="rodape-do-site">
+<p>Estrada Dias Martins nº 894, Bairro Jardim Primavera</p>
+<p>Telefone: (68) 3215-4160</p>
+<p>E-mail: <a href="mailto:diretoria@example.gov.br">diretoria@example.gov.br</a></p>
+</div>
+</body>
+</html>

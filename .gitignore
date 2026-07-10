@@ -1,0 +1,19 @@
+.claude
+
+# Dados extraídos contêm dados pessoais (nome, telefone, e-mail de instrutores).
+# Nada disso entra no repositório. Fixtures de teste são anonimizadas à mão.
+data/
+
+# Segredo usado para salgar os hashes da lista de supressão.
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
